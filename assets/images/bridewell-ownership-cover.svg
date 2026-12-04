@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c9c3be"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#e1ddd9;stroke-width:2}
+      .key{fill:#fff;stroke:#d9c9c6;stroke-width:2}
+      .soft{fill:#f3f1ee;stroke:#e1ddd9;stroke-width:2}
+      .bar{fill:#d1362f}
+      .role{font:600 17px -apple-system,'Helvetica Neue',Arial,sans-serif;letter-spacing:2.5px;fill:#d1362f}
+      .name{font:600 32px Georgia,'Times New Roman',serif;fill:#1a1a1a}
+      .head{font:600 18px -apple-system,'Helvetica Neue',Arial,sans-serif;letter-spacing:4px;fill:#8a8580}
+      .ln{stroke:#c9c3be;stroke-width:3;fill:none}
+    </style>
+  </defs>
+  <rect width="1200" height="800" fill="#faf9f8"/>
+
+  <text class="head" x="330" y="110" text-anchor="middle">OWNERSHIP</text>
+  <text class="head" x="870" y="110" text-anchor="middle">MANAGEMENT</text>
+
+  <!-- ownership column -->
+  <rect class="box" x="120" y="140" width="420" height="120" rx="12"/>
+  <text class="role" x="150" y="186">FREEHOLDER</text>
+  <text class="name" x="150" y="230">The freeholder</text>
+
+  <path class="ln" d="M330 262 V328" marker-end="url(#a)"/>
+
+  <rect class="key" x="120" y="340" width="420" height="120" rx="12"/>
+  <rect class="bar" x="120" y="340" width="6" height="120"/>
+  <text class="role" x="150" y="386">HEAD LESSEE</text>
+  <text class="name" x="150" y="430">Proxima GR Properties</text>
+
+  <path class="ln" d="M330 462 V528" marker-end="url(#a)"/>
+
+  <rect class="soft" x="120" y="540" width="420" height="120" rx="12"/>
+  <text class="role" x="150" y="586">LEASEHOLDERS</text>
+  <text class="name" x="150" y="630">Us</text>
+
+  <!-- bridge -->
+  <path class="ln" d="M544 400 H648" stroke-dasharray="9 8" marker-end="url(#a)"/>
+
+  <!-- management column -->
+  <rect class="key" x="660" y="340" width="420" height="120" rx="12"/>
+  <rect class="bar" x="660" y="340" width="6" height="120"/>
+  <text class="role" x="690" y="386">MANAGING AGENT</text>
+  <text class="name" x="690" y="430">Estates &amp; Management</text>
+
+  <path class="ln" d="M870 462 V528" marker-end="url(#a)"/>
+
+  <rect class="box" x="660" y="540" width="420" height="120" rx="12"/>
+  <text class="role" x="690" y="586">PROPERTY MANAGER</text>
+  <text class="name" x="690" y="630">FirstPort</text>
+</svg>

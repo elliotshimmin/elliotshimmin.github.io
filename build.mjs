@@ -188,7 +188,7 @@ function buildPosts() {
       <h1>${esc(p.title)}</h1>
     </div>
   </div>
-  <div class="post-hero"><img src="${img(p.hero)}" alt="${esc(p.title)}"></div>
+  ${p.showHero === false ? '' : `<div class="post-hero"><img src="${img(p.hero)}" alt="${esc(p.title)}"></div>`}
   <div class="article">
     ${inner}
     <p style="margin-top:40px;"><a class="backlink" href="/notes">← All notes</a></p>

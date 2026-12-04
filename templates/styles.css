@@ -228,6 +228,124 @@ a:hover { color: var(--accent-dark); text-decoration: underline; }
 
 .backlink { display: inline-block; margin-top: 10px; font-size: 14px; letter-spacing: 0.05em; text-transform: uppercase; }
 
+/* ---------- Diagrams: ownership / management chain ---------- */
+.chain {
+  display: grid;
+  grid-template-columns: 1fr 92px 1fr;
+  margin: 26px 0 34px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.chain-col { display: contents; }
+.chain-col:first-child > * { grid-column: 1; }
+.chain-col:last-child > * { grid-column: 3; }
+.chain-col > :nth-child(1) { grid-row: 1; }
+.chain-col > :nth-child(2) { grid-row: 2; }
+.chain-col > :nth-child(3) { grid-row: 3; }
+.chain-col > :nth-child(4) { grid-row: 4; }
+.chain-col > :nth-child(5) { grid-row: 5; }
+.chain-col > :nth-child(6) { grid-row: 6; }
+.article .chain-head {
+  margin: 0 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: center;
+}
+.chain-node, .stack-node {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 14px 16px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.chain-node strong, .stack-node strong {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.3;
+}
+.chain-role {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.chain-note { color: var(--muted); }
+.chain-key { border-color: #d9c9c6; box-shadow: inset 3px 0 0 var(--accent); }
+.chain-you { background: var(--bg-soft); }
+
+/* Vertical "arrow" between two nodes, with its label */
+.chain-link, .stack-link {
+  position: relative;
+  padding: 12px 0 18px 26px;
+  margin-left: 22px;
+  border-left: 2px solid #cfcac6;
+  font-size: 13px;
+  font-style: italic;
+  color: var(--muted);
+}
+.chain-link::after, .stack-link::after {
+  content: "";
+  position: absolute;
+  left: -7px;
+  bottom: 0;
+  border: 6px solid transparent;
+  border-top: 8px solid #cfcac6;
+  border-bottom: 0;
+}
+
+/* Horizontal link between Proxima and E&M */
+.chain-bridge {
+  grid-column: 2;
+  grid-row: 4;
+  align-self: center;
+  position: relative;
+  border-top: 2px dashed #cfcac6;
+  margin: 0 6px;
+}
+.chain-bridge::after {
+  content: "";
+  position: absolute;
+  right: -2px;
+  top: -7px;
+  border: 6px solid transparent;
+  border-left: 8px solid #cfcac6;
+  border-right: 0;
+}
+.chain-bridge span {
+  position: absolute;
+  left: 0; right: 0;
+  bottom: 6px;
+  text-align: center;
+  font-size: 12px;
+  font-style: italic;
+  line-height: 1.3;
+  color: var(--muted);
+}
+
+/* Holding-company stack */
+.stack { max-width: 420px; margin: 22px auto 30px; font-size: 15px; line-height: 1.45; }
+.stack-no { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.stack-no::before { content: "Company no. "; }
+.stack-key { box-shadow: inset 3px 0 0 var(--accent); }
+.stack-end { border-style: dashed; background: var(--bg-soft); }
+.stack-flag { margin-top: 4px; font-size: 14px; color: var(--accent-dark); }
+
+@media (max-width: 640px) {
+  .chain { display: block; }
+  .chain-col { display: block; }
+  .chain-bridge { display: none; }
+  .chain-col + .chain-bridge + .chain-col { display: block; margin-top: 28px; }
+  .article .chain-head { text-align: left; margin-top: 4px; }
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--line);
