@@ -53,6 +53,9 @@ function layout({ title, active = '', body, description = SITE.tagline }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.ico" sizes="32x32 48x48">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
@@ -208,6 +211,7 @@ function copyAssets() {
   fs.mkdirSync(path.join(root, OUT), { recursive: true });
   fs.copyFileSync(path.join(root, 'templates/styles.css'), path.join(root, OUT, 'styles.css'));
   fs.cpSync(path.join(root, 'assets/images'), path.join(root, OUT, 'images'), { recursive: true });
+  fs.cpSync(path.join(root, 'assets/favicon'), path.join(root, OUT), { recursive: true }); // favicon.ico etc. at the site root
   write('CNAME', SITE.domain + '\n');
 }
 
