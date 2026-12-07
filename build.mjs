@@ -22,7 +22,7 @@ const SITE = {
 };
 
 const posts = JSON.parse(read('data/posts.json'))
-  .sort((a, b) => (a.date < b.date ? 1 : -1)); // newest first
+  .sort((a, b) => (a.date < b.date ? 1 : -1)); // newest first, by first-published date ("updated" never reorders)
 
 const fmtDate = (iso) => {
   const [y, m, d] = iso.split('-').map(Number);
@@ -184,7 +184,7 @@ function buildPosts() {
 <article>
   <div class="post-header">
     <div class="wrap">
-      <p class="meta">${fmtDate(p.date)} · ${p.readTime}</p>
+      <p class="meta">${fmtDate(p.date)}${p.updated ? ` · Updated ${fmtDate(p.updated)}` : ''} · ${p.readTime}</p>
       <h1>${esc(p.title)}</h1>
     </div>
   </div>

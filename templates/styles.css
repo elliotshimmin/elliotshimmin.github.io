@@ -346,6 +346,83 @@ a:hover { color: var(--accent-dark); text-decoration: underline; }
   .article .chain-head { text-align: left; margin-top: 4px; }
 }
 
+/* ---------- Note components: stats, timeline, costs ---------- */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  margin: 28px 0 34px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.stat { background: var(--bg); padding: 16px 14px; display: flex; flex-direction: column; gap: 4px; }
+.stat-num {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.1;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.stat-label { font-size: 13px; line-height: 1.35; color: var(--muted); }
+
+.article ol.timeline {
+  list-style: none;
+  margin: 8px 0 30px;
+  padding: 0 0 0 26px;
+  border-left: 2px solid var(--line);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.article ol.timeline li { position: relative; margin: 0 0 20px; }
+.article ol.timeline li:last-child { margin-bottom: 0; }
+.article ol.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -33px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 2px solid #c9c3be;
+}
+.article ol.timeline li.tl-key::before { background: var(--accent); border-color: var(--accent); }
+.article ol.timeline li.tl-flag::before { border-color: var(--accent); }
+.tl-date {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+.tl-key .tl-date, .tl-flag .tl-date { color: var(--accent); }
+
+.table-scroll { overflow-x: auto; margin: 26px 0; }
+.table-scroll table { margin: 0; }
+.article table.costs td.num, .article table.costs th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.article table.costs tr.group td {
+  background: var(--bg-soft);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 8px 12px;
+}
+.article table.costs tfoot td { font-weight: 600; color: var(--ink); border-top: 2px solid var(--ink); }
+
+.article ol.playbook li { margin-bottom: 14px; }
+
+@media (max-width: 640px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .stat-num { font-size: 22px; }
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--line);

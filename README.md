@@ -42,6 +42,9 @@ node preview-server.mjs       # serve at http://localhost:8080
      "excerpt": "One-sentence summary for cards and previews."
    }
    ```
+   `date` is when the note was first published and sets its place in the list.
+   When you revise a note later, leave `date` alone and add `"updated": "YYYY-MM-DD"`:
+   it shows "Updated …" on the note without moving it to the top.
 4. `node build.mjs`, commit, push — Cloudflare Pages redeploys automatically.
 
 ## Deployment

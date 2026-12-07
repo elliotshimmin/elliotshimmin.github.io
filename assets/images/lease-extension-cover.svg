@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <style>
+      .head{font:600 18px -apple-system,'Helvetica Neue',Arial,sans-serif;letter-spacing:4px;fill:#8a8580}
+      .big{font:600 92px Georgia,'Times New Roman',serif;fill:#1a1a1a}
+      .sub{font:400 26px -apple-system,'Helvetica Neue',Arial,sans-serif;fill:#6b6b6b}
+      .date{font:600 17px -apple-system,'Helvetica Neue',Arial,sans-serif;letter-spacing:2.5px;fill:#1a1a1a}
+      .red{fill:#d1362f}
+      .lbl{font:400 21px -apple-system,'Helvetica Neue',Arial,sans-serif;fill:#6b6b6b}
+      .line{stroke:#d9d4cf;stroke-width:4}
+      .dot{fill:#fff;stroke:#c9c3be;stroke-width:4}
+      .key{fill:#d1362f}
+    </style>
+  </defs>
+  <rect width="1200" height="800" fill="#faf9f8"/>
+
+  <text class="head" x="120" y="150">LEASE EXTENSION · BRIDEWELL PLACE</text>
+  <text class="big" x="114" y="270">+90 years</text>
+  <text class="sub" x="120" y="322">2111 → 2201 · peppercorn ground rent</text>
+
+  <!-- timeline: Apr 2025 (x=150) to Dec 2026 (x=1050), 20 months, 45px/month -->
+  <line x1="150" y1="520" x2="1050" y2="520" stroke="#d1362f" stroke-width="4" stroke-dasharray="0"/>
+
+  <circle class="key" cx="150" cy="520" r="13"/>
+  <text class="date" x="150" y="480" text-anchor="middle">APR 2025</text>
+  <text class="lbl" x="150" y="572" text-anchor="middle">Enquiry</text>
+
+  <circle class="dot" cx="352" cy="520" r="11"/>
+  <text class="date" x="352" y="480" text-anchor="middle">AUG 2025</text>
+  <text class="lbl" x="352" y="572" text-anchor="middle">Notice served</text>
+
+  <circle class="dot" cx="600" cy="520" r="11"/>
+  <text class="date" x="600" y="480" text-anchor="middle">APR 2026</text>
+  <text class="lbl" x="600" y="572" text-anchor="middle">Tribunal</text>
+
+  <circle class="dot" cx="825" cy="520" r="11"/>
+  <text class="date" x="825" y="480" text-anchor="middle">AUG 2026</text>
+  <text class="lbl" x="825" y="572" text-anchor="middle">Price agreed</text>
+
+  <circle class="key" cx="1050" cy="520" r="13"/>
+  <text class="date red" x="1050" y="480" text-anchor="middle">DEC 2026</text>
+  <text class="lbl" x="1050" y="572" text-anchor="middle">Completed</text>
+
+  <text class="sub" x="120" y="690">20 months · £22,505 premium · £31,009.50 all in</text>
+</svg>
